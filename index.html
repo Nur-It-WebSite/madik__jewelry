@@ -70,31 +70,41 @@
         <span class="cart-count" id="fixedCartCount">0</span>
       </button>
     </div>
-    <!-- Модальное окно товара -->
+
+    <!-- Модальное окно товара (ОДИН экземпляр!) -->
     <div class="modal" id="modal">
       <div class="modal-overlay" id="modalOverlay"></div>
       <div class="modal-content">
-        <button class="modal-close" id="modalClose" aria-label="Закрыть">
-          ×
-        </button>
-        <div class="modal-body">
-          <div class="modal-image">
-            <img id="modalImage" src="" alt="" />
-          </div>
-          <div class="modal-info">
+        <button class="modal-close" id="modalClose" aria-label="Закрыть">×</button>
+        
+        <div class="modal-image-container">
+            <img id="modalImage" class="modal-image" alt="" />
+            
+            <!-- Кнопки навигации по фото -->
+            <button id="modalPrevBtn" class="modal-nav-btn prev-btn" aria-label="Предыдущее фото" style="display: none;">
+                ‹
+            </button>
+            <button id="modalNextBtn" class="modal-nav-btn next-btn" aria-label="Следующее фото" style="display: none;">
+                ›
+            </button>
+            
+            <div id="modalPhotoCounter" class="modal-photo-counter" style="display: none;"></div>
+        </div>
+        
+        <div class="modal-info">
             <h2 id="modalTitle"></h2>
             <p id="modalDescription"></p>
+            
             <div class="size-selection">
-              <p class="size-label">Выберите размер:</p>
-              <div class="size-buttons" id="sizeButtons"></div>
+                <p>Выберите размер:</p>
+                <div id="sizeButtons" class="size-buttons"></div>
             </div>
-            <button class="select-btn" id="selectBtn" disabled>
-              Выбрать эту модель
-            </button>
-          </div>
+            
+            <button id="selectBtn" class="select-btn">Выбрать эту модель</button>
         </div>
       </div>
     </div>
+
     <!-- Модальное окно заказа -->
     <div class="modal" id="orderModal">
       <div class="modal-overlay" id="orderModalOverlay"></div>
@@ -111,9 +121,7 @@
         </div>
       </div>
     </div>
-    <div class="contact-icons">
-      
-    </div>
+
     <script src="./script.js"></script>
   </body>
 </html>

@@ -527,7 +527,7 @@ const products = [
         category: "Bags",
     },
     {
-        id: 45,
+        id: 46,
         image: "./assets/NikeHoopsEliteMaxAirTigerWhite.jpeg",
         title: "Nike Hoops Elite Max Air / Team Backpack Tiger White",
         description: "Elite Pro Backpack\nOrange",
@@ -675,12 +675,12 @@ const products = [
         description: "Nocta\nBeige",
         color: "Beige",
         sizes: "Размеры: S, M, L, XL, 2XL",
-        availableSizes: ["S, M, L, XL, 2XL"],
+        availableSizes: ["S", "M", "L", "XL", "2XL"],
         category: "Только Вверх",
     },
     {
         id: 71,
-        image: "./assets/\Nike tech fleece  Nocta  Только Вверх - Флиска  Красный.jpeg",
+        image: "./assets/Nike tech fleece  Nocta  Только Вверх - Флиска  Красный.jpeg",
         title: "Nike tech fleece  Nocta  Только Вверх - Флиска  Красный",
         description: "Nocta\nRed",
         color: "Red",
@@ -808,7 +808,7 @@ const products = [
         availableSizes: ["S, M, L, XL, 2XL"],
         category: "Только Вверх",
     },
-     {
+    {
         id: 84,
         image: "./assets/WhatsApp Image 2026-01-15 at 18.34.20.jpeg",
         title: "Nike tech fleece  Nocta  Только Вверх - Флиска Белый",
@@ -818,7 +818,7 @@ const products = [
         availableSizes: ["S, M, L, XL, 2XL"],
         category: "Только Вверх",
     },
-     {
+    {
         id: 85,
         image: "./assets/WhatsApp Image 2026-01-15 at 18.37.19 (1).jpeg",
         title: "Nike tech fleece  Nocta  Только Вверх - Флиска Фиолетовый",
@@ -828,7 +828,7 @@ const products = [
         availableSizes: ["S, M, L, XL, 2XL"],
         category: "Только Вверх",
     },
-     {
+    {
         id: 86,
         image: "./assets/WhatsApp Image 2026-01-15 at 18.37.19.jpeg",
         title: "Nike tech fleece  Nocta  Только Вверх - Флиска Зеленый",
@@ -838,7 +838,7 @@ const products = [
         availableSizes: ["S, M, L, XL, 2XL"],
         category: "Только Вверх",
     },
-     {
+    {
         id: 87,
         image: "./assets/WhatsApp Image 2026-01-15 at 18.37.20 (1).jpeg",
         title: "Nike tech fleece  Nocta  Только Вверх - Флиска Черный",
@@ -848,7 +848,7 @@ const products = [
         availableSizes: ["S, M, L, XL, 2XL"],
         category: "Только Вверх",
     },
-     {
+    {
         id: 88,
         image: "./assets/WhatsApp Image 2026-01-15 at 18.37.20.jpeg",
         title: "Nike tech fleece  Nocta  Только Вверх - Флиска Голубой",
@@ -858,7 +858,7 @@ const products = [
         availableSizes: ["S, M, L, XL, 2XL"],
         category: "Только Вверх",
     },
-     {
+    {
         id: 89,
         image: "./assets/WhatsApp Image 2026-01-15 at 18.37.21 (1).jpeg",
         title: "Nike tech fleece  Nocta  Только Вверх - Флиска Черно-Серый",
@@ -868,7 +868,7 @@ const products = [
         availableSizes: ["S, M, L, XL, 2XL"],
         category: "Только Вверх",
     },
-     {
+    {
         id: 90,
         image: "./assets/WhatsApp Image 2026-01-15 at 18.37.21 (2).jpeg",
         title: "Nike tech fleece  Nocta  Только Вверх - Флиска Серый",
@@ -939,7 +939,7 @@ const products = [
         category: "",
     },
     {
-        id: 96,
+        id: 97,
         image: "./assets/WhatsApp Image 2026-01-15 at 18.39.29 (2).jpeg",
         title: "Nike Tech Fleece Pullover Hoodie + Tech Fleece Jogger Pants Синий",
         description: "Nocta\nBlue",
@@ -949,7 +949,7 @@ const products = [
         category: "",
     },
     {
-        id: 97,
+        id: 98,
         image: "./assets/WhatsApp Image 2026-01-15 at 18.39.28.jpeg",
         title: "Nike Tech Fleece Pullover Hoodie + Tech Fleece Jogger Pants Серый",
         description: "Nocta\nGrey",
@@ -958,8 +958,8 @@ const products = [
         availableSizes: ["S, M, L, XL, 2XL"],
         category: "",
     },
-     {
-        id: 98,
+    {
+        id: 99,
         image: "./assets/WhatsApp Image 2026-01-15 at 18.39.30.jpeg",
         title: "Nike Tech Fleece Pullover Hoodie + Tech Fleece Jogger Pants Коричневый",
         description: "Nocta\nBrown",
@@ -969,7 +969,7 @@ const products = [
         category: "",
     },
     {
-        id: 99,
+        id: 100,
         image: "./assets/WhatsApp Image 2026-01-15 at 18.39.29.jpeg",
         title: "Nike Tech Fleece Pullover Hoodie + Tech Fleece Jogger Pants Черный",
         description: "Nocta\nBlack",
@@ -978,96 +978,458 @@ const products = [
         availableSizes: ["S, M, L, XL, 2XL"],
         category: "",
     },
-    
-    
-    
-    
+    // Добавляем в массив products, например, после существующих товаров Burberry (id 200-202)
+    {
+        id: 204,
+        image: "./assetsBurberry/Burberry  Зип Худи  Синий .jpeg",
+        title: "Burberry Зип Худи Синий",
+        description: "Зип Худи\nСиний",
+        color: "Синий",
+        sizes: "Размеры: S, M, L, XL, 2XL",
+        availableSizes: ["S", "M", "L", "XL", "2XL"],
+        category: "Zip hoodie",
+        brand: "Burberry"
+    },
+    {
+        id: 205,
+        image: "./assetsBurberry/Burberry  Зип Худи  Черный .jpeg",
+        title: "Burberry Зип Худи Черный",
+        description: "Зип Худи\nЧерный",
+        color: "Черный",
+        sizes: "Размеры: S, M, L, XL, 2XL",
+        availableSizes: ["S", "M", "L", "XL", "2XL"],
+        category: "Zip hoodie",
+        brand: "Burberry"
+    },
+    {
+        id: 206,
+        images: [
+            "./assetsBurberry/Burberry  Куртка  Total black 1 фотка.jpeg",
+            "./assetsBurberry/Burberry  Куртка  Total black 2 фотка.jpeg",
+            "./assetsBurberry/Burberry  Куртка  Total black 3 фотка.jpeg"
+        ],
+        title: "Burberry Куртка Total Black",
+        description: "Куртка\nTotal Black",
+        color: "Black",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Jacket",
+        brand: "Burberry"
+    },
+    {
+        id: 207,
+        images: [
+            "./assetsBurberry/Burberry  Куртка  Бежевый  (Рукава съемные) 1фотка.jpeg",
+            "./assetsBurberry/Burberry  Куртка  Бежевый  (Рукава съемные) 2фотка.jpeg",
+            "./assetsBurberry/Burberry  Куртка  Бежевый  (Рукава съемные)3фотка.jpeg"
+        ],
+        title: "Burberry Куртка Бежевый (Рукава съемные)",
+        description: "Куртка (Рукава съемные)\nБежевый",
+        color: "Бежевый",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Jacket",
+        brand: "Burberry"
+    },
+    {
+        id: 208,
+        images: [
+            "./assetsBurberry/Burberry  Куртка  Черная  (Рукава съемные) 1фотка.jpeg",
+            "./assetsBurberry/Burberry  Куртка  Черная  (Рукава съемные) 2 фотка.jpeg",
+            "./assetsBurberry/Burberry  Куртка  Черная  (Рукава съемные) 3фотка.jpeg"
+        ],
+        title: "Burberry Куртка Черная (Рукава съемные)",
+        description: "Куртка (Рукава съемные)\nЧерная",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Jacket",
+        brand: "Burberry"
+    },
+    {
+        id: 209,
+        image: "./assetsBurberry/Burberry  Ремень  Стандарт бежевый.jpeg",
+        title: "Burberry Ремень Стандарт Бежевый",
+        description: "Ремень\nБежевый",
+        color: "Бежевый",
+        sizes: "",
+        availableSizes: [],
+        category: "Belt",
+        brand: "Burberry"
+    },
+    {
+        id: 210,
+        image: "./assetsBurberry/Burberry  Ремень  Черный.jpeg",
+        title: "Burberry Ремень Черный",
+        description: "Ремень\nЧерный",
+        color: "Черный",
+        sizes: "",
+        availableSizes: [],
+        category: "Belt",
+        brand: "Burberry"
+    },
+    {
+        id: 211,
+        image: "./assetsBurberry/Burberry  Свитер   Серый .jpeg",
+        title: "Burberry Свитер Серый",
+        description: "Свитер\nСерый",
+        color: "Серый",
+        sizes: "Размеры: S, M, L, XL, 2XL",
+        availableSizes: ["S", "M", "L", "XL", "2XL"],
+        category: "Sweater",
+        brand: "Burberry"
+    },
+    {
+        id: 212,
+        image: "./assetsBurberry/Burberry  Свитер  Черный .jpeg",
+        title: "Burberry Свитер Черный",
+        description: "Свитер\nЧерный",
+        color: "Черный",
+        sizes: "Размеры: S, M, L, XL, 2XL",
+        availableSizes: ["S", "M", "L", "XL", "2XL"],
+        category: "Sweater",
+        brand: "Burberry"
+    },
+    {
+        id: 213,
+        image: "./assetsBurberry/Burberry  Шапка  Синий.jpeg",
+        title: "Burberry Шапка Синий",
+        description: "Шапка\nСиний",
+        color: "Синий",
+        sizes: "",
+        availableSizes: [],
+        category: "Hat",
+        brand: "Burberry"
+    },
+    {
+        id: 214,
+        image: "./assetsBurberry/Burberry  Шапка  Черный .jpeg",
+        title: "Burberry Шапка Черный",
+        description: "Шапка\nЧерный",
+        color: "Черный",
+        sizes: "",
+        availableSizes: [],
+        category: "Hat",
+        brand: "Burberry"
+    },
+    {
+        id: 215,
+        image: "./assetsBurberry/Burberry  Шапка Серый.jpeg",
+        title: "Burberry Шапка Серый",
+        description: "Шапка\nСерый",
+        color: "Серый",
+        sizes: "",
+        availableSizes: [],
+        category: "Hat",
+        brand: "Burberry"
+    },
+    {
+        id: 216,
+        image: "./assetsBurberry/Burberry  Шарф  Бежевый.jpeg",
+        title: "Burberry Шарф Бежевый",
+        description: "Шарф\nБежевый",
+        color: "Бежевый",
+        sizes: "",
+        availableSizes: [],
+        category: "Scarf",
+        brand: "Burberry"
+    },
+    {
+        id: 217,
+        image: "./assetsBurberry/Burberry  Шарф  Черный.jpeg",
+        title: "Burberry Шарф Черный",
+        description: "Шарф\nЧерный",
+        color: "Черный",
+        sizes: "",
+        availableSizes: [],
+        category: "Scarf",
+        brand: "Burberry"
+    },
+    {
+        id: 218,
+        images: [
+            "./assetsBurberry/Burberry  Зип Худи  Серый  1 фотка.jpeg",
+            "./assetsBurberry/Burberry  Зип Худи  Серый 2фотка.jpeg",
+        ],
+        title: "Burberry Куртка Total Grey",
+        description: "Куртка\nTotal Grey",
+        color: "Grey",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Jacket",
+        brand: "Burberry"
+    },
+    {
+        id: 219,
+        images: [
+            "./assetsBurberry/Burberry  Куртка   Черный 1 фотка.jpeg",
+            "./assetsBurberry/Burberry  Куртка   Черный 2фотка.jpeg",
+            "./assetsBurberry/Burberry  Куртка   Черный  3фотка.jpeg"
+        ],
+        title: "Burberry Куртка Total Black",
+        description: "Куртка\nTotal Black",
+        color: "Black",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Jacket",
+        brand: "Burberry"
+    },
+    // Добавляем после существующего массива products, но ДО следующих функций
+// Например, после строки: const products = [ ... ];
 
-
+{
+    id: 300, // Начинаем с номера, которого еще нет
+    images: [
+        "./assetsMoncler/Moncler  Jacket Серый 1фотка.jpeg",
+        "./assetsMoncler/Moncler  Jacket Серый 2фотка.jpeg",
+    ],
+    title: "Moncler Куртка Серая",
+    description: "Теплая куртка Moncler\nСерый цвет",
+    color: "Серый",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "Jacket",
+    brand: "Moncler"
+},
+{
+    id: 301,
+    images: [
+        "./assetsMoncler/Moncler  Jacket  Черный .jpeg",
+    ],
+    title: "Moncler Куртка Черная",
+    description: "Теплая куртка Moncler\nЧерный цвет",
+    color: "Черный",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "Jacket",
+    brand: "Moncler"
+},
+{
+    id: 302,
+    image: "./assetsMoncler/Moncler  Двойка   Черный .jpeg",
+    title: "Moncler Двойка Черная",
+    description: "Комплект Moncler\nЧерный цвет",
+    color: "Черный",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "Tracksuit",
+    brand: "Moncler"
+},
+{
+    id: 303,
+    image: "./assetsMoncler/Moncler  Двойка Серый.jpeg",
+    title: "Moncler Двойка Серая",
+    description: "Комплект Moncler\nСерый цвет",
+    color: "Серый",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "Tracksuit",
+    brand: "Moncler"
+},
+{
+    id: 304,
+    image: "./assetsMoncler/Moncler  Зип Худи Синий.jpeg",
+    title: "Moncler Зип Худи Синий",
+    description: "Зип худи Moncler\nСиний цвет",
+    color: "Синий",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "Zip hoodie",
+    brand: "Moncler"
+},
+{
+    id: 305,
+    image: "./assetsMoncler/Moncler  Зип Худи Черный .jpeg",
+    title: "Moncler Зип Худи Черный",
+    description: "Зип худи Moncler\nЧерный цвет",
+    color: "Черный",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "Zip hoodie",
+    brand: "Moncler"
+},
+{
+    id: 306,
+    images: [
+        "./assetsMoncler/Moncler  Кардиган  Черный.jpeg",
+        "./assetsMoncler/Moncler  Кардиган  Черный 2 фотка.jpeg"
+    ],
+    title: "Moncler Кардиган Черный",
+    description: "Кардиган Moncler\nЧерный цвет",
+    color: "Черный",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "Cardigan",
+    brand: "Moncler"
+},
+{
+    id: 307,
+    image: "./assetsMoncler/Moncler  Свитшот  Белый .jpeg",
+    title: "Moncler Свитшот Белый",
+    description: "Свитшот Moncler\nБелый цвет",
+    color: "Белый",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "Sweater",
+    brand: "Moncler"
+},
+{
+    id: 308,
+    image: "./assetsMoncler/Moncler  Свитшот  Белый -ЧерныйМ.jpeg",
+    title: "Moncler Свитшот Белый-Черный",
+    description: "Свитшот Moncler\nБело-черный",
+    color: "Бело-черный",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "Sweater",
+    brand: "Moncler"
+},
+{
+    id: 309,
+    image: "./assetsMoncler/Moncler  Свитшот  Черный.jpeg",
+    title: "Moncler Свитшот Черный",
+    description: "Свитшот Moncler\nЧерный цвет",
+    color: "Черный",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "Sweater",
+    brand: "Moncler"
+},
+{
+    id: 310,
+    image: "./assetsMoncler/Moncler  Свитшот  Черный-Белый М.jpeg",
+    title: "Moncler Свитшот Черный-Белый",
+    description: "Свитшот Moncler\nЧерно-белый",
+    color: "Черно-белый",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "Sweater",
+    brand: "Moncler"
+},
+{
+    id: 311,
+    image: "./assetsMoncler/Moncler  Т- Shirt  Белый.jpeg",
+    title: "Moncler Футболка Белая",
+    description: "Футболка Moncler\nБелый цвет",
+    color: "Белый",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "T-shirt",
+    brand: "Moncler"
+},
+{
+    id: 312,
+    image: "./assetsMoncler/Moncler  Т- Shirt  Черный.jpeg",
+    title: "Moncler Футболка Черная",
+    description: "Футболка Moncler\nЧерный цвет",
+    color: "Черный",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "T-shirt",
+    brand: "Moncler"
+},
+{
+    id: 313,
+    image: "./assetsMoncler/Moncler  Шапка  Бежевый  (Помпон съемный).jpeg",
+    title: "Moncler Шапка Бежевая (Помпон съемный)",
+    description: "Шапка Moncler\nБежевый цвет",
+    color: "Бежевый",
+    sizes: "Один размер",
+    availableSizes: ["One Size"],
+    category: "Hat",
+    brand: "Moncler"
+},
+{
+    id: 314,
+    image: "./assetsMoncler/Moncler  Шапка  Белый  (Помпон съемный).jpeg",
+    title: "Moncler Шапка Белая (Помпон съемный)",
+    description: "Шапка Moncler\nБелый цвет",
+    color: "Белый",
+    sizes: "Один размер",
+    availableSizes: ["One Size"],
+    category: "Hat",
+    brand: "Moncler"
+},
+{
+    id: 315,
+    image: "./assetsMoncler/Moncler  Шапка  Белый.jpeg",
+    title: "Moncler Шапка Белая",
+    description: "Шапка Moncler\nБелый цвет",
+    color: "Белый",
+    sizes: "Один размер",
+    availableSizes: ["One Size"],
+    category: "Hat",
+    brand: "Moncler"
+},
+{
+    id: 316,
+    image: "./assetsMoncler/Moncler  Шапка  Серый.jpeg",
+    title: "Moncler Шапка Серая",
+    description: "Шапка Moncler\nСерый цвет",
+    color: "Серый",
+    sizes: "Один размер",
+    availableSizes: ["One Size"],
+    category: "Hat",
+    brand: "Moncler"
+},
+{
+    id: 317,
+    image: "./assetsMoncler/Moncler  Шапка Серый  (Помпон съемный).jpeg",
+    title: "Moncler Шапка Серая (Помпон съемный)",
+    description: "Шапка Moncler\nСерый цвет",
+    color: "Серый",
+    sizes: "Один размер",
+    availableSizes: ["One Size"],
+    category: "Hat",
+    brand: "Moncler"
+},
+{
+    id: 318,
+    image: "./assetsMoncler/Moncler  Шапка  Черный.jpeg",
+    title: "Moncler Шапка Черная",
+    description: "Шапка Moncler\nЧерный цвет",
+    color: "Черный",
+    sizes: "Один размер",
+    availableSizes: ["One Size"],
+    category: "Hat",
+    brand: "Moncler"
+},
+{
+    id: 319,
+    image: "./assetsMoncler/Moncler  Шапка  Черный  (Помпон съемный).jpeg",
+    title: "Moncler Шапка Черная (Помпон съемный)",
+    description: "Шапка Moncler\nЧерный цвет",
+    color: "Черный",
+    sizes: "Один размер",
+    availableSizes: ["One Size"],
+    category: "Hat",
+    brand: "Moncler"
+},
+{
+    id: 320,
+    image: "./assetsMoncler/Moncler  Штаны  Серый.jpeg",
+    title: "Moncler Штаны Серые",
+    description: "Штаны Moncler\nСерый цвет",
+    color: "Серый",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "Pants",
+    brand: "Moncler"
+},
+{
+    id: 321,
+    image: "./assetsMoncler/Moncler  Штаны  Черный.jpeg",
+    title: "Moncler Штаны Черные",
+    description: "Штаны Moncler\nЧерный цвет",
+    color: "Черный",
+    sizes: "Размеры: M, L, XL, 2XL",
+    availableSizes: ["M", "L", "XL", "2XL"],
+    category: "Pants",
+    brand: "Moncler"
+}
 ];
 
-// Группы фильтров цветов (только те, которые нужны)
-const COLOR_GROUPS = [
-    "Белый",
-    "Синий-голубой",
-    "Серый",
-    "Черный",
-    "Зеленый",
-    "Красный-Бордовый",
-    "Оранжевый",
-];
-
-// Порядок и название брендов, которые отображаем первыми
-const BRANDS = ["Nike", "Polo", "Ami Paris"];
-
-// Порядок категорий для сортировки (чтобы похожие вещи шли рядом)
-const CATEGORY_ORDER = [
-    "Только вверх",
-    "Tracksuit",
-    "Zip hoodie",
-    "Hoodie",
-    "Sweater",
-    "Half-zip",
-    "Cardigan",
-    "Longsleeve",
-    "T-shirt",
-    "Shirt",
-    "Jacket",
-    "Pants",
-    "Shorts",
-    "Bags",
-    "Accessories",
-    "Clothes",
-];
-
-// Возвращает бренд товара (по умолчанию Nike для существующих записей)
-function brandOf(p) {
-    return p && p.brand ? p.brand : "Nike";
-}
-
-// Функция, которая нормализует название цвета в одну из групп
-function colorGroup(color) {
-    if (!color) return null;
-    const s = color.toString().toLowerCase();
-    if (/(white|бел)/i.test(s)) return "Белый";
-    if (/(blue|голуб|син|бирюз|cyan)/i.test(s)) return "Синий-голубой";
-    if (/(grey|gray|сер)/i.test(s)) return "Серый";
-    if (/(black|чер)/i.test(s)) return "Черный";
-    if (/(green|зел)/i.test(s)) return "Зеленый";
-    if (/(red|борд|крас)/i.test(s)) return "Красный-Бордовый";
-    if (/(orange|оранж)/i.test(s)) return "Оранжевый";
-    return null;
-}
-
-// Получение уникальных групп цветов, но только из списка COLOR_GROUPS и в нужном порядке
-function getUniqueColors() {
-    const present = new Set();
-    products.forEach((p) => {
-        if (activeFilters.brand && brandOf(p) !== activeFilters.brand) return;
-        const g = colorGroup(p.color);
-        if (g) present.add(g);
-    });
-    return COLOR_GROUPS.filter((g) => present.has(g));
-}
-
-// Получение уникальных размеров
-function getUniqueSizes() {
-    const allSizes = products
-        .filter((p) => !activeFilters.brand || brandOf(p) === activeFilters.brand)
-        .flatMap((p) => p.availableSizes);
-    const uniqueSizes = [...new Set(allSizes)];
-    // Оставим простую сортировку; при желании можно задать порядок вручную
-    return uniqueSizes.sort();
-}
-
-// Получаем уникальные категории (только непустые)
-function getUniqueCategories() {
-    const cats = products
-        .filter((p) => !activeFilters.brand || brandOf(p) === activeFilters.brand)
-        .map((p) => p.category)
-        .filter(Boolean);
-    return [...new Set(cats)];
-}
+// ... (продолжение после массива products и перед функциями)
 
 // Список файлов в папке assets (используется для автоматического сопоставления)
 const ASSET_FILES = [
@@ -1326,9 +1688,7 @@ autoAssignLocalImages();
     });
 })();
 
-// Заготовка для бренда Ami Paris: сюда можно добавить файлы из папки assetsAmiParis
-// По аналогии с Polo, достаточно перечислить имена файлов в AMI_FILES,
-// и карточки создадутся автоматически.
+// Добавляем товары бренда Ami Paris из папки assetsAmiParis
 (function addAmiParisProductsFromAssets() {
     const AMI_FILES = [
         "беж футболка .jpeg",
@@ -1410,7 +1770,7 @@ autoAssignLocalImages();
         // Убираем возможный префикс "Ami Paris"
         rest = rest.replace(/^Ami\s*Paris\s*/i, "").trim();
 
-        // Убираем размеры "S, M, L, XL" если они есть (формат: "Cardigan  S, M, L, XL White")
+        // Убираем размеры "S, M, L, XL" если они есть
         rest = rest.replace(/\s*S\s*,\s*M\s*,\s*L\s*,\s*XL\s*/i, " ").trim();
 
         const parts = rest.split(/\s+/).filter(Boolean);
@@ -1420,7 +1780,7 @@ autoAssignLocalImages();
         if (parts.length === 1) {
             categoryRaw = parts[0];
         } else {
-            // Берем последнее слово как цвет (может быть составным, например "White- black")
+            // Берем последнее слово как цвет
             color = parts[parts.length - 1];
             // Все остальное - категория
             categoryRaw = parts.slice(0, parts.length - 1).join(" ");
@@ -1429,17 +1789,14 @@ autoAssignLocalImages();
         let category = "Clothes";
         const catNorm = categoryRaw.toLowerCase();
         if (catNorm.includes("hoodie") || catNorm.includes("худи")) category = "Hoodie";
-        else if (catNorm.includes("sweatshirt")) category = "Sweatshirt";
         else if (catNorm.includes("cardigan") || catNorm.includes("кардиган")) category = "Cardigan";
         else if (catNorm.includes("sweater") || catNorm.includes("свитер")) category = "Sweater";
         else if (catNorm.includes("зип")) category = "Zip hoodie";
         else if (catNorm.includes("рубашка") || catNorm.includes("рубашкака")) category = "Shirt";
-        else if (catNorm.includes("checkered shirt")) category = "Shirt"; // Рубашка в клетку
+        else if (catNorm.includes("checkered shirt")) category = "Shirt";
+        else if (catNorm.includes("striped sweater")) category = "Sweater";
         else if (catNorm.includes("t-shirt") || catNorm.includes("tshirt") || catNorm.includes("tee") || catNorm.includes("футболка")) category = "T-shirt";
         else if (catNorm.includes("shirt")) category = "Shirt";
-        else if (catNorm.includes("jacket")) category = "Jacket";
-        else if (catNorm.includes("pants") || catNorm.includes("trousers")) category = "Pants";
-        else if (catNorm.includes("shorts")) category = "Shorts";
 
         const hasSizes = true;
         const sizesStr = "Размеры: S, M, L, XL";
@@ -1482,6 +1839,104 @@ autoAssignLocalImages();
         });
     });
 })();
+
+// ... (продолжение остального кода - функции initFilters, filterProducts и т.д.)
+// Группы фильтров цветов (только те, которые нужны)
+const COLOR_GROUPS = [
+    "Белый",
+    "Синий-голубой",
+    "Серый",
+    "Черный",
+    "Зеленый",
+    "Красный-Бордовый",
+    "Оранжевый",
+];
+
+// Порядок и название брендов, которые отображаем первыми
+const BRANDS = ["Nike", "Polo", "Ami Paris", "Burberry", "Moncler"];
+
+// Порядок категорий для сортировки (чтобы похожие вещи шли рядом)
+const CATEGORY_ORDER = [
+    "Только вверх",
+    "Tracksuit",
+    "Zip hoodie",
+    "Hoodie",
+    "Sweater",
+    "Half-zip",
+    "Cardigan",
+    "Longsleeve",
+    "T-shirt",
+    "Shirt",
+    "Jacket",
+    "Pants",
+    "Shorts",
+    "Bags",
+    "Accessories",
+    "Clothes",
+    "Scarf",
+    "Belt",
+    "Hat",
+];
+
+// Глобальные переменные для управления галереей фото
+window.currentProductPhotos = null;
+
+// Возвращает бренд товара (по умолчанию Nike для существующих записей)
+function brandOf(p) {
+    return p && p.brand ? p.brand : "Nike";
+}
+
+// Функция, которая нормализует название цвета в одну из групп
+function colorGroup(color) {
+    if (!color) return null;
+    const s = color.toString().toLowerCase();
+    if (/(white|бел)/i.test(s)) return "Белый";
+    if (/(blue|голуб|син|бирюз|cyan)/i.test(s)) return "Синий-голубой";
+    if (/(grey|gray|сер)/i.test(s)) return "Серый";
+    if (/(black|чер)/i.test(s)) return "Черный";
+    if (/(green|зел)/i.test(s)) return "Зеленый";
+    if (/(red|борд|крас)/i.test(s)) return "Красный-Бордовый";
+    if (/(orange|оранж)/i.test(s)) return "Оранжевый";
+    return null;
+}
+
+// Получение уникальных групп цветов, но только из списка COLOR_GROUPS и в нужном порядке
+function getUniqueColors() {
+    const present = new Set();
+    products.forEach((p) => {
+        if (activeFilters.brand && brandOf(p) !== activeFilters.brand) return;
+        const g = colorGroup(p.color);
+        if (g) present.add(g);
+    });
+    return COLOR_GROUPS.filter((g) => present.has(g));
+}
+
+// Получение уникальных размеров
+function getUniqueSizes() {
+    const allSizes = products
+        .filter((p) => !activeFilters.brand || brandOf(p) === activeFilters.brand)
+        .flatMap((p) => p.availableSizes);
+    const uniqueSizes = [...new Set(allSizes)];
+    // Оставим простую сортировку; при желании можно задать порядок вручную
+    return uniqueSizes.sort();
+}
+
+// Получаем уникальные категории (только непустые)
+function getUniqueCategories() {
+    const cats = products
+        .filter((p) => !activeFilters.brand || brandOf(p) === activeFilters.brand)
+        .map((p) => p.category)
+        .filter(Boolean);
+    return [...new Set(cats)];
+}
+
+// Функция для обработки ошибок загрузки изображений
+function handleImageError(img) {
+    // Заменяем изображение на заглушку
+    img.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200"><rect width="100%" height="100%" fill="%23f0f0f0"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="14" fill="%23666">Нет фото</text></svg>';
+    img.alt = 'Изображение не загружено';
+    console.warn('Image failed to load:', img.src);
+}
 
 // Инициализация фильтров
 function initFilters() {
@@ -1594,7 +2049,7 @@ function filterProducts() {
     if (!activeFilters.brand) {
         const emptyMessage = document.createElement("div");
         emptyMessage.className = "empty-message";
-        emptyMessage.textContent = "Пожалуйста, выберите бренд (Nike или Polo)";
+        emptyMessage.textContent = "Пожалуйста, выберите бренд";
         emptyMessage.style.textAlign = "center";
         emptyMessage.style.padding = "40px";
         emptyMessage.style.color = "#666666";
@@ -1673,13 +2128,35 @@ function createProductCard(product) {
     card.setAttribute("role", "button");
     card.setAttribute("aria-label", `Открыть ${product.title}`);
 
+    const imageContainer = document.createElement("div");
+    imageContainer.className = "product-image-container";
+
     const image = document.createElement("img");
-    image.src = product.image ? encodeURI(product.image) : "";
+
+    // ИСПРАВЛЕНИЕ: проверяем, есть ли массив images
+    if (product.images && Array.isArray(product.images) && product.images.length > 0) {
+        // Используем первую фотку из массива для превью
+        image.src = product.images[0] ? encodeURI(product.images[0]) : "";
+    } else {
+        // Используем обычное одиночное изображение
+        image.src = product.image ? encodeURI(product.image) : "";
+    }
+
     image.alt = product.title;
     image.className = "product-image";
     image.loading = "lazy";
     image.decoding = "async";
     image.addEventListener("error", () => handleImageError(image));
+
+    imageContainer.appendChild(image);
+
+    // Добавляем индикатор нескольких фото (если есть больше одной)
+    if (product.images && Array.isArray(product.images) && product.images.length > 1) {
+        const multiPhotoBadge = document.createElement("div");
+        multiPhotoBadge.className = "multi-photo-badge";
+        multiPhotoBadge.textContent = `${product.images.length} фото`;
+        imageContainer.appendChild(multiPhotoBadge);
+    }
 
     const info = document.createElement("div");
     info.className = "product-info";
@@ -1700,7 +2177,7 @@ function createProductCard(product) {
     info.appendChild(description);
     info.appendChild(sizes);
 
-    card.appendChild(image);
+    card.appendChild(imageContainer);
     card.appendChild(info);
 
     // Обработчик клика — передаём изображение карточки, чтобы в модальном не менять размер
@@ -1732,49 +2209,96 @@ function openModal(product, sourceImageEl) {
     const modalDescription = document.getElementById("modalDescription");
     const sizeButtons = document.getElementById("sizeButtons");
     const selectBtn = document.getElementById("selectBtn");
-
+    
+    // ДОБАВЛЯЕМ ЭЛЕМЕНТЫ ДЛЯ ГАЛЕРЕИ
+    const modalPrevBtn = document.getElementById("modalPrevBtn");
+    const modalNextBtn = document.getElementById("modalNextBtn");
+    const modalPhotoCounter = document.getElementById("modalPhotoCounter");
+    
     // Сохраняем текущий товар и сбрасываем выбранный размер
     currentModalProduct = product;
     selectedSize = null;
+    
+    // ИСПРАВЛЕНИЕ: определяем массив фото для товара
+    const photoArray = (product.images && Array.isArray(product.images) && product.images.length > 0) 
+        ? product.images 
+        : (product.image ? [product.image] : []);
+    
+    let currentPhotoIndex = 0;
+    
+    // Сохраняем данные фото для навигации в глобальной переменной
+    window.currentProductPhotos = {
+        array: photoArray,
+        index: currentPhotoIndex,
+        updateCounter: function() {
+            if (modalPhotoCounter && this.array.length > 1) {
+                modalPhotoCounter.textContent = `${this.index + 1} / ${this.array.length}`;
+            }
+        }
+    };
 
-    modalImage.src = product.image ? encodeURI(product.image) : "";
+    // Устанавливаем первое фото
+    if (photoArray.length > 0) {
+        modalImage.src = encodeURI(photoArray[currentPhotoIndex]);
+    } else {
+        modalImage.src = "";
+    }
+    
     modalImage.alt = product.title;
     modalImage.loading = "lazy";
     modalImage.decoding = "async";
     modalImage.addEventListener("error", () => handleImageError(modalImage));
+
+    // Управление кнопками навигации
+    if (modalPrevBtn && modalNextBtn && modalPhotoCounter) {
+        if (photoArray.length > 1) {
+            modalPrevBtn.style.display = "flex";
+            modalNextBtn.style.display = "flex";
+            modalPhotoCounter.style.display = "block";
+            modalPhotoCounter.textContent = `${currentPhotoIndex + 1} / ${photoArray.length}`;
+            
+            // УДАЛЯЕМ старые обработчики и добавляем новые
+            modalPrevBtn.onclick = null;
+            modalNextBtn.onclick = null;
+            
+            // Правильно привязываем обработчики
+            modalPrevBtn.addEventListener('click', navigateToPrevPhoto);
+            modalNextBtn.addEventListener('click', navigateToNextPhoto);
+        } else {
+            modalPrevBtn.style.display = "none";
+            modalNextBtn.style.display = "none";
+            modalPhotoCounter.style.display = "none";
+        }
+    }
 
     // Если экран мобильный — включаем полноэкранный режим для модального изображения
     const isMobile = window.innerWidth <= 767;
     const modalEl = document.getElementById('modal');
     if (isMobile) {
         modalEl.classList.add('fullscreen-image');
-        // Даем CSS контролировать размер (чтобы картинка занимала окно)
         modalImage.style.width = '';
         modalImage.style.height = '';
         modalImage.style.maxWidth = '';
         modalImage.style.objectFit = 'cover';
     } else {
         modalEl.classList.remove('fullscreen-image');
-        // Если передан элемент-источник (из карточки), подгоняем размеры модального изображения
         if (sourceImageEl && sourceImageEl instanceof Element) {
             try {
                 const w = sourceImageEl.clientWidth;
                 const h = sourceImageEl.clientHeight;
-                // Устанавливаем inline-стили, чтобы изображение в модальном окне оставалось тем же по размеру
                 modalImage.style.width = w + "px";
                 modalImage.style.height = h + "px";
                 modalImage.style.objectFit = "cover";
-                // Ограничение по max-width чтобы не выходило за границы модального
                 modalImage.style.maxWidth = "100%";
             } catch (e) { }
         } else {
-            // Сбрасываем на поведение по-умолчанию
             modalImage.style.width = "";
             modalImage.style.height = "";
             modalImage.style.objectFit = "cover";
             modalImage.style.maxWidth = "";
         }
     }
+    
     modalTitle.textContent = product.title;
     modalDescription.textContent = product.description;
 
@@ -1796,20 +2320,16 @@ function openModal(product, sourceImageEl) {
         btn.className = "size-btn";
         btn.textContent = size;
         btn.addEventListener("click", () => {
-            // Убираем выделение с других кнопок
             sizeButtons.querySelectorAll(".size-btn").forEach((b) => {
                 b.classList.remove("selected");
             });
-            // Выделяем выбранную
             btn.classList.add("selected");
             selectedSize = size;
-            // Активируем кнопку выбора
             selectBtn.disabled = false;
         });
         sizeButtons.appendChild(btn);
     });
 
-    // Если есть размеры — по умолчанию кнопка выключена, иначе включена (товар без размеров)
     if (sizes.length > 0) {
         selectBtn.disabled = true;
     } else {
@@ -1825,6 +2345,39 @@ function openModal(product, sourceImageEl) {
     setTimeout(() => {
         document.getElementById("modalClose").focus();
     }, 100);
+}
+
+// ФУНКЦИИ ДЛЯ НАВИГАЦИИ ПО ФОТО
+function navigateToPrevPhoto() {
+    if (!window.currentProductPhotos || window.currentProductPhotos.array.length <= 1) return;
+    
+    const modalImage = document.getElementById("modalImage");
+    const modalPhotoCounter = document.getElementById("modalPhotoCounter");
+    
+    if (window.currentProductPhotos.index > 0) {
+        window.currentProductPhotos.index--;
+        modalImage.src = encodeURI(window.currentProductPhotos.array[window.currentProductPhotos.index]);
+        
+        if (modalPhotoCounter) {
+            modalPhotoCounter.textContent = `${window.currentProductPhotos.index + 1} / ${window.currentProductPhotos.array.length}`;
+        }
+    }
+}
+
+function navigateToNextPhoto() {
+    if (!window.currentProductPhotos || window.currentProductPhotos.array.length <= 1) return;
+    
+    const modalImage = document.getElementById("modalImage");
+    const modalPhotoCounter = document.getElementById("modalPhotoCounter");
+    
+    if (window.currentProductPhotos.index < window.currentProductPhotos.array.length - 1) {
+        window.currentProductPhotos.index++;
+        modalImage.src = encodeURI(window.currentProductPhotos.array[window.currentProductPhotos.index]);
+        
+        if (modalPhotoCounter) {
+            modalPhotoCounter.textContent = `${window.currentProductPhotos.index + 1} / ${window.currentProductPhotos.array.length}`;
+        }
+    }
 }
 
 // Закрытие модального окна
@@ -1848,7 +2401,7 @@ function selectProduct(product, size) {
         id: product.id,
         title: product.title,
         description: product.description,
-        image: product.image,
+        image: product.images ? product.images[0] : product.image,
         size: size || '',
     };
 
@@ -1923,7 +2476,7 @@ function submitOrder() {
     let message = "Здравствуйте! Хочу заказать:\n\n";
 
     cart.forEach((item, index) => {
-        message += `${item.title}\n${item.description}\nРазмер: ${item.size}`;
+        message += `${item.title}\n${item.description}\n${item.size ? `Размер: ${item.size}` : ''}`;
         if (index < cart.length - 1) {
             message += "\n\n";
         }
@@ -1950,21 +2503,32 @@ function initModalHandlers() {
     const modalOverlay = document.getElementById("modalOverlay");
     const selectBtn = document.getElementById("selectBtn");
     const orderBtn = document.getElementById("orderBtn");
-    const cartBtn = document.getElementById("cartBtn");
 
     // Модальное окно товара
     modalClose.addEventListener("click", closeModal);
     modalOverlay.addEventListener("click", closeModal);
 
+    // Обработка клавиатуры
     document.addEventListener("keydown", (e) => {
+        const modalActive = document.getElementById("modal").classList.contains("active");
+        const orderModalActive = document.getElementById("orderModal").classList.contains("active");
+        
         if (e.key === "Escape") {
-            if (modal.classList.contains("active")) {
+            if (modalActive) {
                 closeModal();
             }
-            if (
-                document.getElementById("orderModal").classList.contains("active")
-            ) {
+            if (orderModalActive) {
                 closeOrderModal();
+            }
+        }
+        
+        // Навигация по фото стрелками клавиатуры
+        if (modalActive) {
+            if (e.key === "ArrowLeft") {
+                navigateToPrevPhoto();
+            }
+            if (e.key === "ArrowRight") {
+                navigateToNextPhoto();
             }
         }
     });
@@ -2013,6 +2577,7 @@ function initModalHandlers() {
     // Обработчик отправки заказа
     submitOrderBtn.addEventListener("click", submitOrder);
 }
+
 // Инициализация при загрузке страницы
 document.addEventListener("DOMContentLoaded", () => {
     initFilters();
