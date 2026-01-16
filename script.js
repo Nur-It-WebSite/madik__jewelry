@@ -2590,4 +2590,31 @@ document.addEventListener("DOMContentLoaded", () => {
             img.addEventListener("error", () => handleImageError(img));
         });
     }, 100);
+
+    // Добавь этот код в твой JS файл (после всех функций)
+
+// Закрытие модального свайпом вниз (для мобильных)
+let touchStartY = 0;
+let touchEndY = 0;
+
+document.addEventListener('touchstart', function(e) {
+  if (e.target.closest('.modal-content')) {
+    touchStartY = e.changedTouches[0].screenY;
+  }
+}, {passive: true});
+
+document.addEventListener('touchend', function(e) {
+  if (e.target.closest('.modal-content')) {
+    touchEndY = e.changedTouches[0].screenY;
+    const swipeDistance = touchEndY - touchStartY;
+    
+    // Если свайп вниз больше 100px
+    if (swipeDistance > 100) {
+      const modal = document.getElementById('modal');
+      if (modal.classList.contains('active')) {
+        closeModal();
+      }
+    }
+  }
+}, {passive: true});
 });

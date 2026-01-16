@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nike Tech Fleece - Каталог</title>
+    <title>Madik Jewelry - Каталог одежды</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -11,6 +11,255 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./style.css" />
+    <style>
+      /* Дополнительные стили для мобильной версии */
+      @media (max-width: 767px) {
+        /* ФИКС МОДАЛЬНОГО ОКНА ДЛЯ МОБИЛЬНЫХ */
+        .modal {
+          align-items: flex-end !important;
+          justify-content: center;
+        }
+        
+        .modal-content {
+          width: 100% !important;
+          max-width: 100% !important;
+          max-height: 85vh !important;
+          margin: 0 !important;
+          border-radius: 20px 20px 0 0 !important;
+          position: fixed !important;
+          bottom: 0 !important;
+          left: 0 !important;
+          right: 0 !important;
+          top: auto !important;
+          animation: slideUp 0.3s ease-out !important;
+        }
+        
+        @keyframes slideUp {
+          from { transform: translateY(100%); }
+          to { transform: translateY(0); }
+        }
+        
+        .modal-overlay {
+          background: rgba(0, 0, 0, 0.5) !important;
+        }
+        
+        .modal-body {
+          display: flex;
+          flex-direction: column;
+          max-height: 85vh;
+        }
+        
+        .modal-image-container {
+          height: 35vh !important;
+          max-height: 35vh !important;
+          min-height: 250px;
+          border-radius: 0;
+          margin-bottom: 0;
+        }
+        
+        .modal-image {
+          height: 100%;
+          width: 100%;
+          object-fit: contain;
+          background: #f8f8f8;
+        }
+        
+        .modal-info {
+          padding: 20px !important;
+          max-height: 50vh;
+          overflow-y: auto;
+          flex-shrink: 0;
+        }
+        
+        .modal-info h2 {
+          font-size: 18px !important;
+          margin-bottom: 10px !important;
+          line-height: 1.3;
+        }
+        
+        .modal-info p {
+          font-size: 14px !important;
+          margin-bottom: 8px !important;
+        }
+        
+        .size-selection {
+          margin: 15px 0 !important;
+        }
+        
+        .size-label {
+          font-size: 15px !important;
+          margin-bottom: 10px !important;
+        }
+        
+        .size-buttons {
+          gap: 8px !important;
+        }
+        
+        .size-btn {
+          padding: 10px 14px !important;
+          font-size: 13px !important;
+          min-width: 45px !important;
+          margin: 2px;
+        }
+        
+        .select-btn {
+          font-size: 16px !important;
+          padding: 14px !important;
+          margin-top: 15px !important;
+          margin-bottom: env(safe-area-inset-bottom, 0px);
+        }
+        
+        .modal-close {
+          position: fixed !important;
+          top: 10px !important;
+          right: 10px !important;
+          background: rgba(255, 255, 255, 0.9) !important;
+          color: #333 !important;
+          z-index: 1003;
+          width: 40px;
+          height: 40px;
+          font-size: 24px;
+        }
+        
+        /* ФИКС КАРТОЧЕК В КАТАЛОГЕ */
+        .catalog {
+          grid-template-columns: repeat(2, 1fr) !important;
+          gap: 10px !important;
+          padding: 0 8px !important;
+        }
+        
+        .product-card {
+          height: auto !important;
+          min-height: 240px !important;
+          max-height: 240px !important;
+          padding: 8px !important;
+          border-radius: 12px !important;
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+          border: 1px solid #eaeaea !important;
+        }
+        
+        .product-image-container {
+          height: 130px !important;
+          margin-bottom: 8px !important;
+        }
+        
+        .product-image {
+          height: 100% !important;
+          object-fit: cover !important;
+          border-radius: 8px !important;
+        }
+        
+        .product-info {
+          padding: 0 !important;
+        }
+        
+        .product-title {
+          font-size: 12px !important;
+          line-height: 1.3 !important;
+          height: 30px !important;
+          overflow: hidden !important;
+          margin-bottom: 4px !important;
+          display: -webkit-box !important;
+          -webkit-line-clamp: 2 !important;
+          -webkit-box-orient: vertical !important;
+        }
+        
+        .product-description {
+          font-size: 10px !important;
+          line-height: 1.2 !important;
+          height: 24px !important;
+          margin-bottom: 4px !important;
+          overflow: hidden !important;
+          display: -webkit-box !important;
+          -webkit-line-clamp: 2 !important;
+          -webkit-box-orient: vertical !important;
+        }
+        
+        .product-sizes {
+          font-size: 10px !important;
+          margin-top: auto !important;
+          padding-top: 6px !important;
+          border-top: 1px solid #eee !important;
+        }
+        
+        /* БЕЙДЖ НЕСКОЛЬКИХ ФОТО */
+        .multi-photo-badge {
+          position: absolute;
+          top: 6px;
+          right: 6px;
+          background: rgba(0, 0, 0, 0.7);
+          color: white;
+          font-size: 10px;
+          padding: 2px 6px;
+          border-radius: 10px;
+          z-index: 2;
+        }
+      }
+      
+      /* ФИКС ДЛЯ IOS SAFARI */
+      @supports (-webkit-touch-callout: none) {
+        .modal-content {
+          max-height: calc(85vh - env(safe-area-inset-bottom, 0px)) !important;
+        }
+        
+        .select-btn {
+          margin-bottom: calc(15px + env(safe-area-inset-bottom, 0px)) !important;
+        }
+      }
+      
+      /* ФИКС ДЛЯ ВЕРТИКАЛЬНЫХ ФОТО Moncler */
+      .product-image[src*="Moncler"] {
+        object-fit: contain !important;
+        background: #f8f8f8 !important;
+      }
+      
+      /* КНОПКИ НАВИГАЦИИ ДЛЯ ФОТО */
+      .modal-nav-btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(255, 255, 255, 0.9);
+        border: none;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        font-size: 24px;
+        cursor: pointer;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 10;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        transition: all 0.2s ease;
+      }
+      
+      .modal-nav-btn:hover {
+        background: white;
+        transform: translateY(-50%) scale(1.1);
+      }
+      
+      .prev-btn {
+        left: 15px;
+      }
+      
+      .next-btn {
+        right: 15px;
+      }
+      
+      .modal-photo-counter {
+        position: absolute;
+        bottom: 15px;
+        right: 15px;
+        background: rgba(0, 0, 0, 0.7);
+        color: white;
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 14px;
+        font-weight: 500;
+        display: none;
+        z-index: 5;
+      }
+    </style>
   </head>
   <body>
     <header class="header">
@@ -53,7 +302,7 @@
           <div class="filter-group">
             <label class="filter-label">Категория:</label>
             <div class="filter-buttons" id="categoryFilters">
-              <!-- Кнопки фильтров по категории (например, Сумки) будут добавлены через JavaScript -->
+              <!-- Кнопки фильтров по категории будут добавлены через JavaScript -->
             </div>
           </div>
         </div>
@@ -71,7 +320,7 @@
       </button>
     </div>
 
-    <!-- Модальное окно товара (ОДИН экземпляр!) -->
+    <!-- Модальное окно товара -->
     <div class="modal" id="modal">
       <div class="modal-overlay" id="modalOverlay"></div>
       <div class="modal-content">
@@ -122,6 +371,34 @@
       </div>
     </div>
 
+    <script>
+      // Закрытие модального свайпом вниз (для мобильных)
+      let touchStartY = 0;
+      let touchEndY = 0;
+      
+      document.addEventListener('touchstart', function(e) {
+        if (e.target.closest('.modal-content')) {
+          touchStartY = e.changedTouches[0].screenY;
+        }
+      }, {passive: true});
+      
+      document.addEventListener('touchend', function(e) {
+        if (e.target.closest('.modal-content')) {
+          touchEndY = e.changedTouches[0].screenY;
+          const swipeDistance = touchEndY - touchStartY;
+          
+          // Если свайп вниз больше 100px
+          if (swipeDistance > 100) {
+            const modal = document.getElementById('modal');
+            if (modal.classList.contains('active')) {
+              if (typeof closeModal === 'function') {
+                closeModal();
+              }
+            }
+          }
+        }
+      }, {passive: true});
+    </script>
     <script src="./script.js"></script>
   </body>
 </html>
