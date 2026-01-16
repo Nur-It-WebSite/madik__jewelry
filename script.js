@@ -1175,258 +1175,921 @@ const products = [
         brand: "Burberry"
     },
     // Добавляем после существующего массива products, но ДО следующих функций
-// Например, после строки: const products = [ ... ];
+    // Например, после строки: const products = [ ... ];
 
-{
-    id: 300, // Начинаем с номера, которого еще нет
-    images: [
-        "./assetsMoncler/Moncler  Jacket Серый 1фотка.jpeg",
-        "./assetsMoncler/Moncler  Jacket Серый 2фотка.jpeg",
-    ],
-    title: "Moncler Куртка Серая",
-    description: "Теплая куртка Moncler\nСерый цвет",
-    color: "Серый",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "Jacket",
-    brand: "Moncler"
-},
-{
-    id: 301,
-    images: [
-        "./assetsMoncler/Moncler  Jacket  Черный .jpeg",
-    ],
-    title: "Moncler Куртка Черная",
-    description: "Теплая куртка Moncler\nЧерный цвет",
-    color: "Черный",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "Jacket",
-    brand: "Moncler"
-},
-{
-    id: 302,
-    image: "./assetsMoncler/Moncler  Двойка   Черный .jpeg",
-    title: "Moncler Двойка Черная",
-    description: "Комплект Moncler\nЧерный цвет",
-    color: "Черный",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "Tracksuit",
-    brand: "Moncler"
-},
-{
-    id: 303,
-    image: "./assetsMoncler/Moncler  Двойка Серый.jpeg",
-    title: "Moncler Двойка Серая",
-    description: "Комплект Moncler\nСерый цвет",
-    color: "Серый",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "Tracksuit",
-    brand: "Moncler"
-},
-{
-    id: 304,
-    image: "./assetsMoncler/Moncler  Зип Худи Синий.jpeg",
-    title: "Moncler Зип Худи Синий",
-    description: "Зип худи Moncler\nСиний цвет",
-    color: "Синий",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "Zip hoodie",
-    brand: "Moncler"
-},
-{
-    id: 305,
-    image: "./assetsMoncler/Moncler  Зип Худи Черный .jpeg",
-    title: "Moncler Зип Худи Черный",
-    description: "Зип худи Moncler\nЧерный цвет",
-    color: "Черный",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "Zip hoodie",
-    brand: "Moncler"
-},
-{
-    id: 306,
-    images: [
-        "./assetsMoncler/Moncler  Кардиган  Черный.jpeg",
-        "./assetsMoncler/Moncler  Кардиган  Черный 2 фотка.jpeg"
-    ],
-    title: "Moncler Кардиган Черный",
-    description: "Кардиган Moncler\nЧерный цвет",
-    color: "Черный",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "Cardigan",
-    brand: "Moncler"
-},
-{
-    id: 307,
-    image: "./assetsMoncler/Moncler  Свитшот  Белый .jpeg",
-    title: "Moncler Свитшот Белый",
-    description: "Свитшот Moncler\nБелый цвет",
-    color: "Белый",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "Sweater",
-    brand: "Moncler"
-},
-{
-    id: 308,
-    image: "./assetsMoncler/Moncler  Свитшот  Белый -ЧерныйМ.jpeg",
-    title: "Moncler Свитшот Белый-Черный",
-    description: "Свитшот Moncler\nБело-черный",
-    color: "Бело-черный",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "Sweater",
-    brand: "Moncler"
-},
-{
-    id: 309,
-    image: "./assetsMoncler/Moncler  Свитшот  Черный.jpeg",
-    title: "Moncler Свитшот Черный",
-    description: "Свитшот Moncler\nЧерный цвет",
-    color: "Черный",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "Sweater",
-    brand: "Moncler"
-},
-{
-    id: 310,
-    image: "./assetsMoncler/Moncler  Свитшот  Черный-Белый М.jpeg",
-    title: "Moncler Свитшот Черный-Белый",
-    description: "Свитшот Moncler\nЧерно-белый",
-    color: "Черно-белый",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "Sweater",
-    brand: "Moncler"
-},
-{
-    id: 311,
-    image: "./assetsMoncler/Moncler  Т- Shirt  Белый.jpeg",
-    title: "Moncler Футболка Белая",
-    description: "Футболка Moncler\nБелый цвет",
-    color: "Белый",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "T-shirt",
-    brand: "Moncler"
-},
-{
-    id: 312,
-    image: "./assetsMoncler/Moncler  Т- Shirt  Черный.jpeg",
-    title: "Moncler Футболка Черная",
-    description: "Футболка Moncler\nЧерный цвет",
-    color: "Черный",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "T-shirt",
-    brand: "Moncler"
-},
-{
-    id: 313,
-    image: "./assetsMoncler/Moncler  Шапка  Бежевый  (Помпон съемный).jpeg",
-    title: "Moncler Шапка Бежевая (Помпон съемный)",
-    description: "Шапка Moncler\nБежевый цвет",
-    color: "Бежевый",
-    sizes: "Один размер",
-    availableSizes: ["One Size"],
-    category: "Hat",
-    brand: "Moncler"
-},
-{
-    id: 314,
-    image: "./assetsMoncler/Moncler  Шапка  Белый  (Помпон съемный).jpeg",
-    title: "Moncler Шапка Белая (Помпон съемный)",
-    description: "Шапка Moncler\nБелый цвет",
-    color: "Белый",
-    sizes: "Один размер",
-    availableSizes: ["One Size"],
-    category: "Hat",
-    brand: "Moncler"
-},
-{
-    id: 315,
-    image: "./assetsMoncler/Moncler  Шапка  Белый.jpeg",
-    title: "Moncler Шапка Белая",
-    description: "Шапка Moncler\nБелый цвет",
-    color: "Белый",
-    sizes: "Один размер",
-    availableSizes: ["One Size"],
-    category: "Hat",
-    brand: "Moncler"
-},
-{
-    id: 316,
-    image: "./assetsMoncler/Moncler  Шапка  Серый.jpeg",
-    title: "Moncler Шапка Серая",
-    description: "Шапка Moncler\nСерый цвет",
-    color: "Серый",
-    sizes: "Один размер",
-    availableSizes: ["One Size"],
-    category: "Hat",
-    brand: "Moncler"
-},
-{
-    id: 317,
-    image: "./assetsMoncler/Moncler  Шапка Серый  (Помпон съемный).jpeg",
-    title: "Moncler Шапка Серая (Помпон съемный)",
-    description: "Шапка Moncler\nСерый цвет",
-    color: "Серый",
-    sizes: "Один размер",
-    availableSizes: ["One Size"],
-    category: "Hat",
-    brand: "Moncler"
-},
-{
-    id: 318,
-    image: "./assetsMoncler/Moncler  Шапка  Черный.jpeg",
-    title: "Moncler Шапка Черная",
-    description: "Шапка Moncler\nЧерный цвет",
-    color: "Черный",
-    sizes: "Один размер",
-    availableSizes: ["One Size"],
-    category: "Hat",
-    brand: "Moncler"
-},
-{
-    id: 319,
-    image: "./assetsMoncler/Moncler  Шапка  Черный  (Помпон съемный).jpeg",
-    title: "Moncler Шапка Черная (Помпон съемный)",
-    description: "Шапка Moncler\nЧерный цвет",
-    color: "Черный",
-    sizes: "Один размер",
-    availableSizes: ["One Size"],
-    category: "Hat",
-    brand: "Moncler"
-},
-{
-    id: 320,
-    image: "./assetsMoncler/Moncler  Штаны  Серый.jpeg",
-    title: "Moncler Штаны Серые",
-    description: "Штаны Moncler\nСерый цвет",
-    color: "Серый",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "Pants",
-    brand: "Moncler"
-},
-{
-    id: 321,
-    image: "./assetsMoncler/Moncler  Штаны  Черный.jpeg",
-    title: "Moncler Штаны Черные",
-    description: "Штаны Moncler\nЧерный цвет",
-    color: "Черный",
-    sizes: "Размеры: M, L, XL, 2XL",
-    availableSizes: ["M", "L", "XL", "2XL"],
-    category: "Pants",
-    brand: "Moncler"
-}
+    {
+        id: 300, // Начинаем с номера, которого еще нет
+        images: [
+            "./assetsMoncler/Moncler  Jacket Серый 1фотка.jpeg",
+            "./assetsMoncler/Moncler  Jacket Серый 2фотка.jpeg",
+        ],
+        title: "Moncler Куртка Серая",
+        description: "Теплая куртка Moncler\nСерый цвет",
+        color: "Серый",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Jacket",
+        brand: "Moncler"
+    },
+    {
+        id: 301,
+        images: [
+            "./assetsMoncler/Moncler  Jacket  Черный .jpeg",
+        ],
+        title: "Moncler Куртка Черная",
+        description: "Теплая куртка Moncler\nЧерный цвет",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Jacket",
+        brand: "Moncler"
+    },
+    {
+        id: 302,
+        image: "./assetsMoncler/Moncler  Двойка   Черный .jpeg",
+        title: "Moncler Двойка Черная",
+        description: "Комплект Moncler\nЧерный цвет",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Tracksuit",
+        brand: "Moncler"
+    },
+    {
+        id: 303,
+        image: "./assetsMoncler/Moncler  Двойка Серый.jpeg",
+        title: "Moncler Двойка Серая",
+        description: "Комплект Moncler\nСерый цвет",
+        color: "Серый",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Tracksuit",
+        brand: "Moncler"
+    },
+    {
+        id: 304,
+        image: "./assetsMoncler/Moncler  Зип Худи Синий.jpeg",
+        title: "Moncler Зип Худи Синий",
+        description: "Зип худи Moncler\nСиний цвет",
+        color: "Синий",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Zip hoodie",
+        brand: "Moncler"
+    },
+    {
+        id: 305,
+        image: "./assetsMoncler/Moncler  Зип Худи Черный .jpeg",
+        title: "Moncler Зип Худи Черный",
+        description: "Зип худи Moncler\nЧерный цвет",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Zip hoodie",
+        brand: "Moncler"
+    },
+    {
+        id: 306,
+        images: [
+            "./assetsMoncler/Moncler  Кардиган  Черный.jpeg",
+            "./assetsMoncler/Moncler  Кардиган  Черный 2 фотка.jpeg"
+        ],
+        title: "Moncler Кардиган Черный",
+        description: "Кардиган Moncler\nЧерный цвет",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Cardigan",
+        brand: "Moncler"
+    },
+    {
+        id: 307,
+        image: "./assetsMoncler/Moncler  Свитшот  Белый .jpeg",
+        title: "Moncler Свитшот Белый",
+        description: "Свитшот Moncler\nБелый цвет",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Sweater",
+        brand: "Moncler"
+    },
+    {
+        id: 308,
+        image: "./assetsMoncler/Moncler  Свитшот  Белый -ЧерныйМ.jpeg",
+        title: "Moncler Свитшот Белый-Черный",
+        description: "Свитшот Moncler\nБело-черный",
+        color: "Бело-черный",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Sweater",
+        brand: "Moncler"
+    },
+    {
+        id: 309,
+        image: "./assetsMoncler/Moncler  Свитшот  Черный.jpeg",
+        title: "Moncler Свитшот Черный",
+        description: "Свитшот Moncler\nЧерный цвет",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Sweater",
+        brand: "Moncler"
+    },
+    {
+        id: 310,
+        image: "./assetsMoncler/Moncler  Свитшот  Черный-Белый М.jpeg",
+        title: "Moncler Свитшот Черный-Белый",
+        description: "Свитшот Moncler\nЧерно-белый",
+        color: "Черно-белый",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Sweater",
+        brand: "Moncler"
+    },
+    {
+        id: 311,
+        image: "./assetsMoncler/Moncler  Т- Shirt  Белый.jpeg",
+        title: "Moncler Футболка Белая",
+        description: "Футболка Moncler\nБелый цвет",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "T-shirt",
+        brand: "Moncler"
+    },
+    {
+        id: 312,
+        image: "./assetsMoncler/Moncler  Т- Shirt  Черный.jpeg",
+        title: "Moncler Футболка Черная",
+        description: "Футболка Moncler\nЧерный цвет",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "T-shirt",
+        brand: "Moncler"
+    },
+    {
+        id: 313,
+        image: "./assetsMoncler/Moncler  Шапка  Бежевый  (Помпон съемный).jpeg",
+        title: "Moncler Шапка Бежевая (Помпон съемный)",
+        description: "Шапка Moncler\nБежевый цвет",
+        color: "Бежевый",
+        sizes: "Один размер",
+        availableSizes: ["One Size"],
+        category: "Hat",
+        brand: "Moncler"
+    },
+    {
+        id: 314,
+        image: "./assetsMoncler/Moncler  Шапка  Белый  (Помпон съемный).jpeg",
+        title: "Moncler Шапка Белая (Помпон съемный)",
+        description: "Шапка Moncler\nБелый цвет",
+        color: "Белый",
+        sizes: "Один размер",
+        availableSizes: ["One Size"],
+        category: "Hat",
+        brand: "Moncler"
+    },
+    {
+        id: 315,
+        image: "./assetsMoncler/Moncler  Шапка  Белый.jpeg",
+        title: "Moncler Шапка Белая",
+        description: "Шапка Moncler\nБелый цвет",
+        color: "Белый",
+        sizes: "Один размер",
+        availableSizes: ["One Size"],
+        category: "Hat",
+        brand: "Moncler"
+    },
+    {
+        id: 316,
+        image: "./assetsMoncler/Moncler  Шапка  Серый.jpeg",
+        title: "Moncler Шапка Серая",
+        description: "Шапка Moncler\nСерый цвет",
+        color: "Серый",
+        sizes: "Один размер",
+        availableSizes: ["One Size"],
+        category: "Hat",
+        brand: "Moncler"
+    },
+    {
+        id: 317,
+        image: "./assetsMoncler/Moncler  Шапка Серый  (Помпон съемный).jpeg",
+        title: "Moncler Шапка Серая (Помпон съемный)",
+        description: "Шапка Moncler\nСерый цвет",
+        color: "Серый",
+        sizes: "Один размер",
+        availableSizes: ["One Size"],
+        category: "Hat",
+        brand: "Moncler"
+    },
+    {
+        id: 318,
+        image: "./assetsMoncler/Moncler  Шапка  Черный.jpeg",
+        title: "Moncler Шапка Черная",
+        description: "Шапка Moncler\nЧерный цвет",
+        color: "Черный",
+        sizes: "Один размер",
+        availableSizes: ["One Size"],
+        category: "Hat",
+        brand: "Moncler"
+    },
+    {
+        id: 319,
+        image: "./assetsMoncler/Moncler  Шапка  Черный  (Помпон съемный).jpeg",
+        title: "Moncler Шапка Черная (Помпон съемный)",
+        description: "Шапка Moncler\nЧерный цвет",
+        color: "Черный",
+        sizes: "Один размер",
+        availableSizes: ["One Size"],
+        category: "Hat",
+        brand: "Moncler"
+    },
+    {
+        id: 320,
+        image: "./assetsMoncler/Moncler  Штаны  Серый.jpeg",
+        title: "Moncler Штаны Серые",
+        description: "Штаны Moncler\nСерый цвет",
+        color: "Серый",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Pants",
+        brand: "Moncler"
+    },
+    {
+        id: 321,
+        image: "./assetsMoncler/Moncler  Штаны  Черный.jpeg",
+        title: "Moncler Штаны Черные",
+        description: "Штаны Moncler\nЧерный цвет",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL",
+        availableSizes: ["M", "L", "XL", "2XL"],
+        category: "Pants",
+        brand: "Moncler"
+    },
+
+    // Пример нового бренда:
+    {
+        id: 400, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  T - shirt  Белая  Розовые Кубики.jpeg",
+            "./assetsStussy/Stussy  T - shirt  Белая  Розовые Кубики.jpeg 2Фотка.jpeg"
+        ],
+        title: "Stussy Футболка Белая Розовые Кубики",
+        description: "Описание товара\nБелая футболка с розовыми кубиками",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "T-shirt",
+        brand: "Stussy"
+    },
+    {
+        id: 401, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  T- shirt  Белая.jpeg",
+            "./assetsStussy/Stussy  T- shirt  Белый 2 Фотка.jpeg"
+        ],
+        title: "Stussy Футболка Белая ",
+        description: "Описание товара\nБелая футболка ",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "T-shirt",
+        brand: "Stussy"
+    },
+    {
+        id: 402, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  T- shirt  Белый 8 1фотка.jpeg",
+            "./assetsStussy/Stussy  T- shirt  Белый 8.jpeg"
+        ],
+        title: "Stussy Футболка Белая ",
+        description: "Описание товара\nБелая футболка ",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "T-shirt",
+        brand: "Stussy"
+    },
+    {
+        id: 403, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  T- shirt  Белый.jpeg",
+        ],
+        title: "Stussy Футболка Белая ",
+        description: "Описание товара\nБелая футболка ",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "T-shirt",
+        brand: "Stussy"
+    },
+    {
+        id: 404, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  T- shirt  Голубой.jpeg",
+        ],
+        title: "Stussy Футболка Голубая ",
+        description: "Описание товара\nГолубая футболка ",
+        color: "Голубой",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "T-shirt",
+        brand: "Stussy"
+    },
+    {
+        id: 405, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  T- shirt  Серый.jpeg",
+        ],
+        title: "Stussy Футболка Серая ",
+        description: "Описание товара\nСерая футболка ",
+        color: "Серый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "T-shirt",
+        brand: "Stussy"
+    },
+    {
+        id: 406, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  T- shirt  Синий.jpeg",
+        ],
+        title: "Stussy Футболка Синяя ",
+        description: "Описание товара\nСиняя футболка ",
+        color: "Синий",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "T-shirt",
+        brand: "Stussy"
+    },
+    {
+        id: 407, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  T- shirt  Темно Синий.jpeg",
+        ],
+        title: "Stussy Футболка Темно Синяя ",
+        description: "Описание товара\nТемно Синяя футболка ",
+        color: "Темно Синий",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "T-shirt",
+        brand: "Stussy"
+    },
+    {
+        id: 408, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  T- Shirt  Черная.jpeg",
+            "./assetsStussy/Stussy  T- Shirt  Черный 2Фотка.jpeg"
+        ],
+        title: "Stussy Футболка Черная ",
+        description: "Описание товара\nЧерная футболка с кубиками ",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "T-shirt",
+        brand: "Stussy"
+    },
+    {
+        id: 409, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  T- shirt  Черный .jpeg",
+            "./assetsStussy/Stussy  T- shirt  Черный  2Фотка.jpeg",
+        ],
+        title: "Stussy Футболка Черная ",
+        description: "Описание товара\nЧерная футболка ",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "T-shirt",
+        brand: "Stussy"
+    },
+    {
+        id: 410, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  T- shirt  Черный 8 1фотка.jpeg",
+            "./assetsStussy/Stussy  T- shirt  Черный 8 2фотка.jpeg",
+        ],
+        title: "Stussy Футболка Черная 8 ",
+        description: "Описание товара\nЧерная футболка 8",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "T-shirt",
+        brand: "Stussy"
+    },
+    {
+        id: 411, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  T- shirt  Черный Скорпион.jpeg",
+        ],
+        title: "Stussy Футболка Черная Скорпион ",
+        description: "Описание товара\nЧерная футболка Скорпион",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "T-shirt",
+        brand: "Stussy"
+    },
+    {
+        id: 412, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Зип Худи Бежевый.jpeg",
+        ],
+        title: "Stussy Зип Худи Бежевый ",
+        description: "Описание товара\nБежевый зип худи",
+        color: "Бежевый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Zip hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 413, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Зип Худи Белый.jpeg",
+        ],
+        title: "Stussy Зип Худи Белый ",
+        description: "Описание товара\nБелый зип худи",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Zip hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 414, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Зип Худи Серый.jpeg",
+        ],
+        title: "Stussy Зип Худи Серый",
+        description: "Описание товара\nСерый зип худи",
+        color: "Серый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Zip hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 415, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Зип Худи Черный.jpeg",
+        ],
+        title: "Stussy Зип Худи Черный",
+        description: "Описание товара\nЧерный зип худи",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Zip hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 416, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Свитшот  Белый.jpeg",
+            "./assetsStussy/Stussy  Свитшот  Белый 2 Фотка.jpeg",
+        ],
+        title: "Stussy Свитшот Белый",
+        description: "Описание товара\nБелый свитшот",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Sweater",
+        brand: "Stussy"
+    },
+    {
+        id: 417, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Свитшот Черный.jpeg",
+            "./assetsStussy/Stussy  Свитшот Черный 2фотка.jpeg",
+        ],
+        title: "Stussy Свитшот Черный",
+        description: "Описание товара\nЧерный свитшот",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Sweater",
+        brand: "Stussy"
+    },
+    {
+        id: 418, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Худи Белый .jpeg",
+        ],
+        title: "Stussy Худи Белый",
+        description: "Описание товара\nБелый худи",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 419, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Худи Белый 8.jpeg",
+        ],
+        title: "Stussy Худи Белый 8",
+        description: "Описание товара\nБелый худи 8",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 420, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Худи Белый Кубики.jpeg",
+        ],
+        title: "Stussy Худи Белый Кубики",
+        description: "Описание товара\nБелый худи Белые Кубики",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 421, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Худи Белый Розовые Кубики.jpeg",
+        ],
+        title: "Stussy Худи Белый Розовые Кубики",
+        description: "Описание товара\nБелый худи Розовые Кубики",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 422, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Худи Белый.jpeg",
+        ],
+        title: "Stussy Худи Белый ",
+        description: "Описание товара\nБелый худи ",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 423, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Худи Синий.jpeg",
+        ],
+        title: "Stussy Худи Синий",
+        description: "Описание товара\nСиний худи ",
+        color: "Синий",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 424, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Худи Чёрный.jpeg",
+        ],
+        title: "Stussy Худи Черный",
+        description: "Описание товара\nЧерный худи ",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 425, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Худи Чёрный .jpeg",
+        ],
+        title: "Stussy Худи Черный",
+        description: "Описание товара\nЧерный худи ",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 426, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Худи Чёрный 8.jpeg",
+        ],
+        title: "Stussy Худи Черный 8",
+        description: "Описание товара\nЧерный худи 8 ",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 427, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Худи Чёрный Кубики.jpeg",
+        ],
+        title: "Stussy Худи Черный Кубики",
+        description: "Описание товара\nЧерный худи Кубики ",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 428, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Худи Чёрный Кубики.jpeg",
+        ],
+        title: "Stussy Худи Черный Кубики",
+        description: "Описание товара\nЧерный худи Кубики ",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 429, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Худи Черный.jpeg",
+        ],
+        title: "Stussy Худи Черный ",
+        description: "Описание товара\nЧерный худи",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 430, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Худи Чёрный.jpeg",
+        ],
+        title: "Stussy Худи Черный ",
+        description: "Описание товара\nЧерный худи",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hoodie",
+        brand: "Stussy"
+    },
+    {
+        id: 431, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Свитшот  Stussy  Черный.jpeg",
+        ],
+        title: "Stussy СвитшотЧерный ",
+        description: "Описание товара\nЧерный свитшот",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Sweater",
+        brand: "Stussy"
+    },
+    {
+        id: 432, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Свитшот  Stussy  Черный Желтые Кубики.jpeg",
+        ],
+        title: "Stussy Свитшот Черный Желтые Кубики",
+        description: "Описание товара\nЧерный свитшот с желтыми кубиками",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Sweater",
+        brand: "Stussy"
+    },
+    {
+        id: 433, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Свитер Stussy  Черный.jpeg",
+            "./assetsStussy/Свитер Stussy  Черный 2Фотка.jpeg",
+        ],
+        title: "Stussy Свитер Черный ",
+        description: "Описание товара\nЧерный свитер",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Sweater",
+        brand: "Stussy"
+    },
+    {
+        id: 434, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Свитер Stussy  Черный и Розовый.jpeg",
+        ],
+        title: "Stussy Свитер Черный и Розовый",
+        description: "Описание товара\nЧерный и Розовый свитер",
+        color: "Черный и Розовый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Sweater",
+        brand: "Stussy"
+    },
+    {
+        id: 435, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Свитер Stussy  Розовый.jpeg",
+        ],
+        title: "Stussy Свитер Розовый",
+        description: "Описание товара\nРозовый свитер",
+        color: "Розовый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Sweater",
+        brand: "Stussy"
+    },
+    {
+        id: 436, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Куртка  Stussy  Черный.jpeg",
+        ],
+        title: "Stussy Куртка Черный",
+        description: "Описание товара\nЧерная куртка",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Jacket",
+        brand: "Stussy"
+    },
+    {
+        id: 437, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Куртка  Stussy  Черный Внутри Серый.jpeg",
+        ],
+        title: "Stussy Куртка Черный",
+        description: "Описание товара\nЧерная куртка с серым внутри",
+        color: "Черно-серый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Jacket",
+        brand: "Stussy"
+    },
+    {
+        id: 438, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Куртка  Stussy  Черный Внутри Серый и Розовый.jpeg",
+        ],
+        title: "Stussy Куртка Черный Внутри Серый и Розовый",
+        description: "Описание товара\nЧерная куртка с серым и розовым внутри",
+        color: "Черный с серым и розовым",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Jacket",
+        brand: "Stussy"
+    },
+    {
+        id: 439, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Куртка  Stussy  Черный Внутри Розовый.jpeg",
+        ],
+        title: "Stussy Куртка Черный Внутри Розовый",
+        description: "Описание товара\nЧерная куртка с розовым внутри",
+        color: "Черный с розовым",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Jacket",
+        brand: "Stussy"
+    },
+    {
+        id: 440, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Шапка Белая.jpeg",
+        ],
+        title: "Stussy Шапка Белая",
+        description: "Описание товара\nБелая шапка",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hat",
+        brand: "Stussy"
+    },
+    {
+        id: 441, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Шапка Бордовая.jpeg",
+        ],
+        title: "Stussy Шапка Бордовая",
+        description: "Описание товара\nБордовая шапка",
+        color: "Бордовый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hat",
+        brand: "Stussy"
+    },
+     {
+        id: 442, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Шапка Серая.jpeg",
+        ],
+        title: "Stussy Шапка Серая",
+        description: "Описание товара\nСерая шапка",
+        color: "Серый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hat",
+        brand: "Stussy"
+    },
+     {
+        id: 443, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Шапка Черная.jpeg",
+        ],
+        title: "Stussy Шапка Черная",
+        description: "Описание товара\nЧерная шапка",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hat",
+        brand: "Stussy"
+    },
+    {
+        id: 444, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Шапка Черная .jpeg",
+        ],
+        title: "Stussy Шапка Черная",
+        description: "Описание товара\nЧерная шапка",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hat",
+        brand: "Stussy"
+    },
+      {
+        id: 445, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Кепка Бежевый.jpeg",
+        ],
+        title: "Stussy Кепка Черная",
+        description: "Описание товара\nЧерная кепка",
+        color: "Бежевый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hat",
+        brand: "Stussy"
+    },
+     {
+        id: 446, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Кепка Белая.jpeg",
+        ],
+        title: "Stussy Кепка Белая",
+        description: "Описание товара\nБелая кепка",
+        color: "Белый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hat",
+        brand: "Stussy"
+    },
+     {
+        id: 447, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Кепка Зеленый.jpeg",
+        ],
+        title: "Stussy Кепка Зеленая",
+        description: "Описание товара\nЗеленая кепка",
+        color: "Зеленый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hat",
+        brand: "Stussy"
+    },
+     {
+        id: 448, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Кепка Розовый.jpeg",
+        ],
+        title: "Stussy Кепка Розовая",
+        description: "Описание товара\nРозовая кепка",
+        color: "Розовый",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hat",
+        brand: "Stussy"
+    },
+     {
+        id: 449, // следующий номер после Moncler
+        images: [
+            "./assetsStussy/Stussy  Кепка Черная.jpeg",
+        ],
+        title: "Stussy Кепка Черная",
+        description: "Описание товара\nЧерная кепка",
+        color: "Черный",
+        sizes: "Размеры: M, L, XL, 2XL, 3XL",
+        availableSizes: ["M", "L", "XL", "2XL", "3XL"],
+        category: "Hat",
+        brand: "Stussy"
+    },
+
+
 ];
 
 // ... (продолжение после массива products и перед функциями)
@@ -1853,7 +2516,7 @@ const COLOR_GROUPS = [
 ];
 
 // Порядок и название брендов, которые отображаем первыми
-const BRANDS = ["Nike", "Polo", "Ami Paris", "Burberry", "Moncler"];
+const BRANDS = ["Nike", "Polo", "Ami Paris", "Burberry", "Moncler", "Stussy"];
 
 // Порядок категорий для сортировки (чтобы похожие вещи шли рядом)
 const CATEGORY_ORDER = [
@@ -2209,28 +2872,28 @@ function openModal(product, sourceImageEl) {
     const modalDescription = document.getElementById("modalDescription");
     const sizeButtons = document.getElementById("sizeButtons");
     const selectBtn = document.getElementById("selectBtn");
-    
+
     // ДОБАВЛЯЕМ ЭЛЕМЕНТЫ ДЛЯ ГАЛЕРЕИ
     const modalPrevBtn = document.getElementById("modalPrevBtn");
     const modalNextBtn = document.getElementById("modalNextBtn");
     const modalPhotoCounter = document.getElementById("modalPhotoCounter");
-    
+
     // Сохраняем текущий товар и сбрасываем выбранный размер
     currentModalProduct = product;
     selectedSize = null;
-    
+
     // ИСПРАВЛЕНИЕ: определяем массив фото для товара
-    const photoArray = (product.images && Array.isArray(product.images) && product.images.length > 0) 
-        ? product.images 
+    const photoArray = (product.images && Array.isArray(product.images) && product.images.length > 0)
+        ? product.images
         : (product.image ? [product.image] : []);
-    
+
     let currentPhotoIndex = 0;
-    
+
     // Сохраняем данные фото для навигации в глобальной переменной
     window.currentProductPhotos = {
         array: photoArray,
         index: currentPhotoIndex,
-        updateCounter: function() {
+        updateCounter: function () {
             if (modalPhotoCounter && this.array.length > 1) {
                 modalPhotoCounter.textContent = `${this.index + 1} / ${this.array.length}`;
             }
@@ -2243,7 +2906,7 @@ function openModal(product, sourceImageEl) {
     } else {
         modalImage.src = "";
     }
-    
+
     modalImage.alt = product.title;
     modalImage.loading = "lazy";
     modalImage.decoding = "async";
@@ -2256,11 +2919,11 @@ function openModal(product, sourceImageEl) {
             modalNextBtn.style.display = "flex";
             modalPhotoCounter.style.display = "block";
             modalPhotoCounter.textContent = `${currentPhotoIndex + 1} / ${photoArray.length}`;
-            
+
             // УДАЛЯЕМ старые обработчики и добавляем новые
             modalPrevBtn.onclick = null;
             modalNextBtn.onclick = null;
-            
+
             // Правильно привязываем обработчики
             modalPrevBtn.addEventListener('click', navigateToPrevPhoto);
             modalNextBtn.addEventListener('click', navigateToNextPhoto);
@@ -2298,7 +2961,7 @@ function openModal(product, sourceImageEl) {
             modalImage.style.maxWidth = "";
         }
     }
-    
+
     modalTitle.textContent = product.title;
     modalDescription.textContent = product.description;
 
@@ -2350,14 +3013,14 @@ function openModal(product, sourceImageEl) {
 // ФУНКЦИИ ДЛЯ НАВИГАЦИИ ПО ФОТО
 function navigateToPrevPhoto() {
     if (!window.currentProductPhotos || window.currentProductPhotos.array.length <= 1) return;
-    
+
     const modalImage = document.getElementById("modalImage");
     const modalPhotoCounter = document.getElementById("modalPhotoCounter");
-    
+
     if (window.currentProductPhotos.index > 0) {
         window.currentProductPhotos.index--;
         modalImage.src = encodeURI(window.currentProductPhotos.array[window.currentProductPhotos.index]);
-        
+
         if (modalPhotoCounter) {
             modalPhotoCounter.textContent = `${window.currentProductPhotos.index + 1} / ${window.currentProductPhotos.array.length}`;
         }
@@ -2366,14 +3029,14 @@ function navigateToPrevPhoto() {
 
 function navigateToNextPhoto() {
     if (!window.currentProductPhotos || window.currentProductPhotos.array.length <= 1) return;
-    
+
     const modalImage = document.getElementById("modalImage");
     const modalPhotoCounter = document.getElementById("modalPhotoCounter");
-    
+
     if (window.currentProductPhotos.index < window.currentProductPhotos.array.length - 1) {
         window.currentProductPhotos.index++;
         modalImage.src = encodeURI(window.currentProductPhotos.array[window.currentProductPhotos.index]);
-        
+
         if (modalPhotoCounter) {
             modalPhotoCounter.textContent = `${window.currentProductPhotos.index + 1} / ${window.currentProductPhotos.array.length}`;
         }
@@ -2512,7 +3175,7 @@ function initModalHandlers() {
     document.addEventListener("keydown", (e) => {
         const modalActive = document.getElementById("modal").classList.contains("active");
         const orderModalActive = document.getElementById("orderModal").classList.contains("active");
-        
+
         if (e.key === "Escape") {
             if (modalActive) {
                 closeModal();
@@ -2521,7 +3184,7 @@ function initModalHandlers() {
                 closeOrderModal();
             }
         }
-        
+
         // Навигация по фото стрелками клавиатуры
         if (modalActive) {
             if (e.key === "ArrowLeft") {
@@ -2593,28 +3256,28 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Добавь этот код в твой JS файл (после всех функций)
 
-// Закрытие модального свайпом вниз (для мобильных)
-let touchStartY = 0;
-let touchEndY = 0;
+    // Закрытие модального свайпом вниз (для мобильных)
+    let touchStartY = 0;
+    let touchEndY = 0;
 
-document.addEventListener('touchstart', function(e) {
-  if (e.target.closest('.modal-content')) {
-    touchStartY = e.changedTouches[0].screenY;
-  }
-}, {passive: true});
+    document.addEventListener('touchstart', function (e) {
+        if (e.target.closest('.modal-content')) {
+            touchStartY = e.changedTouches[0].screenY;
+        }
+    }, { passive: true });
 
-document.addEventListener('touchend', function(e) {
-  if (e.target.closest('.modal-content')) {
-    touchEndY = e.changedTouches[0].screenY;
-    const swipeDistance = touchEndY - touchStartY;
-    
-    // Если свайп вниз больше 100px
-    if (swipeDistance > 100) {
-      const modal = document.getElementById('modal');
-      if (modal.classList.contains('active')) {
-        closeModal();
-      }
-    }
-  }
-}, {passive: true});
+    document.addEventListener('touchend', function (e) {
+        if (e.target.closest('.modal-content')) {
+            touchEndY = e.changedTouches[0].screenY;
+            const swipeDistance = touchEndY - touchStartY;
+
+            // Если свайп вниз больше 100px
+            if (swipeDistance > 100) {
+                const modal = document.getElementById('modal');
+                if (modal.classList.contains('active')) {
+                    closeModal();
+                }
+            }
+        }
+    }, { passive: true });
 });
